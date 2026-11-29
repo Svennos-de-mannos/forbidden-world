@@ -822,5 +822,35 @@
   "color": "#7A1C1C",
   "image": "assets/images/characters/alistair-ravenshade.jpg",
   "text": "Alistair Ravenshade descends from an ancient bloodline of renowned vampire hunters. For generations, his family dedicated their lives to protecting humanity from vampires and the monsters that lurk in their shadows. However, as time passed, the Ravenshade name faded into obscurity, leaving Alistair as the last living heir to carry on his family's sworn oath against the darkness."
-}
+},
+  {
+    "id": "npc-peter-eliot",
+    "kind": "npc",
+    "campaign": ["openeyes"],
+    "name": "Dr. Peter Eliot",
+    "role": "Former Surgeon of Marrow Station",
+    "race": "Human",
+    "class": "",
+    "age": "",
+    "aliveStatus": "alive",
+    "residence": "In Transit (Seeking Royal Service)",
+    "color": "#5C1E1E",
+    "image": "assets/images/characters/peter-eliot.jpg",
+    "text": "Dr. Peter Eliot is a brilliant, embittered surgeon recognizable by his long lab coat and smashed glass helmet. Having once worked alongside court physician Arthur Marrow, Eliot was cursed and bound by Norex Volcron and the Architect entity to keep Volcron's Frostcreep-afflicted daughter, Charlie, alive inside Marrow Station for 200 years. In December 1089, he manipulated Hather into destroying the Astrolux battery sustaining Charlie, surgically extracted the Architect-forged blade housing Hather from Alice Charcole's chest, implanted red dragon lungs in its place, and fled the castle via train to seek employment under King Alexander."
+  },
+  {
+    "id": "npc-nerium-leander",
+    "kind": "npc",
+    "campaign": ["openeyes"],
+    "name": "Nerium Leander",
+    "role": "Guild Nurse",
+    "race": "Fleshwarped",
+    "class": "",
+    "age": "",
+    "aliveStatus": "alive",
+    "residence": "Wonderless Timing Guildgrounds",
+    "color": "#FA8072",
+    "image": "assets/images/characters/nerium-leander.jpg",
+    "text": "Nerium Leander is a young, unsettling yet oddly endearing flesh-construct who served as Dr. Peter Eliot's surgical nurse inside Marrow Station for two centuries. Sporting multiple mouths across her body and a living, toothy dress alongside a peculiar fascination with bones, she possesses a sweet, sisterly demeanor. Following Eliot's abandonment of the station, the party recruited Nerium to return with them to establish and run the Wonderless Timing Guild's new infirmary."
+  }
 ]

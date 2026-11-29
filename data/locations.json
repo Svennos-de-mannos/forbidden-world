@@ -454,5 +454,29 @@
     "parent": "g-hunter-station",
     "color": "#4A3B32",
     "text": "A grim subterranean detention block beneath the arena used to hold special combat guests and prisoners. Lining the stone walls are standard-issue Black Cloak weapons used for centuries of interrogation, and its solitary cell long held the tortured Astrolux knight Regor."
+  },
+  {
+    "id": "marrow-infirmary",
+    "campaign": "openeyes",
+    "title": "Marrow Infirmary",
+    "parent": "marrow-station",
+    "color": "#FA8072",
+    "text": "A quiet, clinical recovery ward branching off from the main performance halls of Marrow Station. For two centuries, this sterile chamber housed Charlie Volcron—the Frostcreep-afflicted daughter of Norex Volcron—kept alive in suspended stasis via fleshy life-support tubes connected to an Astrolux battery in the adjacent wing."
+  },
+  {
+    "id": "marrow-operation-rooms",
+    "campaign": "openeyes",
+    "title": "Marrow Operation Rooms",
+    "parent": "marrow-station",
+    "color": "#C42847",
+    "text": "A grim, flesh-warped surgical theater inside Marrow Station formerly overseen by Dr. Pieter Eliot and his multi-mouthed nurse, Nerium Leander. Equipped with cold operating tables, specimen vats, and a bottomless chute leading into the lowest depths of the castle, this room served as the site where Eliot extracted Hather's blade from Alice Charcole and implanted red dragon lungs in its place."
+  },
+  {
+    "id": "wonderless-timing-infirmary",
+    "campaign": "openeyes",
+    "title": "Wonderless Timing Infirmary",
+    "parent": "wonderless-guildgrounds",
+    "color": "#FA8072",
+    "text": "A newly established medical facility constructed on the Wonderless Timing Guildgrounds following the expedition to Marrow Station. Staffed and managed by the recruited flesh-construct nurse Nerium Leander, the infirmary provides specialized healing, anatomical recovery, and trauma care for returning guild operatives."
   }
 ]
