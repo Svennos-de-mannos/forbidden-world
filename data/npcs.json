@@ -852,5 +852,22 @@
     "color": "#FA8072",
     "image": "assets/images/characters/nerium-leander.jpg",
     "text": "Nerium Leander is a young, unsettling yet oddly endearing flesh-construct who served as Dr. Peter Eliot's surgical nurse inside Marrow Station for two centuries. Sporting multiple mouths across her body and a living, toothy dress alongside a peculiar fascination with bones, she possesses a sweet, sisterly demeanor. Following Eliot's abandonment of the station, the party recruited Nerium to return with them to establish and run the Wonderless Timing Guild's new infirmary."
-  }
+  },
+  {
+  "id": "player-adriana",
+  "kind": "player",
+  "campaign": [
+    "openeyes"
+  ],
+  "name": "Adriana",
+  "role": "Grave Warden",
+  "race": "Hexblood (Undead)",
+  "class": "Requiem of the Haunt",
+  "age": "",
+  "aliveStatus": "undead",
+  "residence": "Wonderless Timing Guildgrounds",
+  "color": "#4B3B5C",
+  "image": "assets/images/characters/adriana.jpg",
+  "text": "Adriana is an Hexblood Grave Warden who arrived at the Wonderless Timing Guildgrounds sealed inside a coffin, completely stripped of her past memories and personal history. Driven solely by an inexplicable compulsion to join the guild's expeditions into the subterranean castle, she brings haunting, death-attuned magic to the vanguard."
+}
 ]
