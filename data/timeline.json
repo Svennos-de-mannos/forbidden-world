@@ -363,6 +363,25 @@
     "tag": "Session Log",
     "color": "#d9a927",
     "date": ""
+  },
+    {
+    "order": 25,
+    "type": "session",
+    "sessionId": "session-openeyes-07",
+    "title": "Operation Judgement: Revenge for Thalia (Session 7)",
+    "text": "Document by Jack Lemon, based on the purchased—and fiercely determined—field report of Alice Charcole\n\nI am archiving this file with a mixture of profound relief and renewed, cold dread. The joint operation into Eagle's Hope has finally concluded, leaving our primary local mechanical threat dismantled, yet uncovering an alarming conspiracy reaching all the way to the Crown.\n\nThe morning began at the Wonderless Timing Guildhall, where Alice Charcole and Bippo awaited reinforcements. Notably, the dangerous reality-bleeding anomaly known as **JK failed to appear**—a sudden, inexplicable absence that has left our containment teams on high alert, though it spared the mission from further dimensional instability. In his place, a courier delivered a sealed wooden coffin addressed to the guild's highest-ranking present officers. Upon opening it, Alice and Bippo discovered **Adriana**—an undead, Sylvan-accented Grave Warden driven by an intense compulsion to join their expeditions, accompanied by an invisible spirit companion she calls *'Lilly.'*\n\nJoined by **Sigismund**, Champion of the Order of the Black Cloak, the newly formed joint task force entered the frozen perimeter of Eagle's Hope to finally complete **Operation Judgement** and eliminate **Mister Sun**. Along the ravine, one of the watching Nothics approached Adriana and handed her a spinning cube of ice—a silent, eerie clue seemingly orchestrated by her spirit companion.\n\nEntering the scorched ruins of the **Forgemaster's Restaurant**, the squad was greeted by four automated robot butlers speaking in the stolen, mimicked voices of their fallen allies and the old staff: Ninos, Head Forgemaster Roghar, the original maître d', and—most horrifyingly—**Dr. Thalia Veil**. Moments after being seated, the ruined, biomechanical monstrosity known as **Mister Sun** ambushed them.\n\nA brutal, fast-paced skirmish erupted across the dining hall. When Alice's draconic flames failed to slow the construct—which had adapted to fire since their first encounter—Adriana struck its chassis, exposing an overheating cooling core, and realized the Nothic's ice cube was the key. Acting as bait, Alice lured the screeching abomination toward the kitchen freezer, enduring a near-fatal chest wound before Bippo blasted a dart tipped with Adriana's enchanted ice directly into the back of Mister Sun's skull. With its gears frozen by thermal shock, Sigismund battered the construct down and Adriana delivered the killing blow—deactivating the four stage butlers and extinguishing the central fire pit.\n\nInspecting the deactivated butler bearing Thalia's voice, Alice discovered the late doctor's mutilated remains stuffed cruelly inside the metal casing. Using her red dragon breath, Alice cremated her friend on the spot, collecting her ashes inside the butler's hollow head and salvaging the jazz vinyl from the restaurant's record player before descending the newly revealed spiral staircase behind the stage.\n\nBeneath the restaurant, the squad breached **Roghar's Foundry**—a vast subterranean warehouse housing a private railway platform. Waiting on the tracks was a gleaming **Golden Chariot Train** manned by a small robotic host. The construct delivered an extraordinary invitation: **King Alexander himself** had summoned the squad aboard this VIP train to travel to **Brass Station**, instructing them to return soon dressed in their finest attire. Crucially, the automaton let slip a disturbing warning: *the King has not been himself ever since he began working alongside 'Volcron.'*\n\nBefore departing, Bippo claimed the depowered **Forgemaster's Hammer** from the workshop and slotted the purged **Starcore** from Peregrine directly into its star-shaped socket, instantly awakening the weapon's immense cosmic power.\n\nReturning to the surface, Alice used the guild forge to install the *Kinetic Piston Shield* upgrade onto Sigismund's shield in gratitude for saving her life, before ascending a quiet hill at sunset to scatter Dr. Veil's ashes. With Mister Sun destroyed, Alice has reaffirmed her intent to fulfill her secret courier contract for me in **Sha Isfet** before boarding the King's train to confront whatever 'Volcron' has done to the throne.\n\nend report",
+    "tag": "Session Log",
+    "color": "#d9a927",
+    "date": ""
+  },
+   {
+    "order": 25.1,
+    "type": "event",
+    "title": "The Termination of Anomaly JK",
+    "text": "Following his uncharacteristic absence during Operation Judgement, the reality-bleeding anomaly known as JK is discovered dead inside his quarters at the Wonderless Timing Guildgrounds; having been fatally stabbed in his bed by mister Pineberry and his extradimensional consultant, Harley Seer.",
+    "tag": "World Event",
+    "color": "#d9a927",
+    "date": ""
   }
 ]
 

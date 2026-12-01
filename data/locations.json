@@ -478,5 +478,13 @@
     "parent": "wonderless-guildgrounds",
     "color": "#FA8072",
     "text": "A newly established medical facility constructed on the Wonderless Timing Guildgrounds following the expedition to Marrow Station. Staffed and managed by the recruited flesh-construct nurse Nerium Leander, the infirmary provides specialized healing, anatomical recovery, and trauma care for returning guild operatives."
+  },
+   {
+    "id": "roghars-foundry",
+    "campaign": "openeyes",
+    "title": "Roghar's Foundry",
+    "parent": "forgemasters-restaurant",
+    "color": "#B8860B",
+    "text": "A vast subterranean warehouse and private royal workshop hidden behind the central fire pit of the Forgemaster's Restaurant. Formerly serving as the personal forge of Head Forgemaster Roghar, the chamber houses an obsidian anvil, ancient crafting tools, and a private railway platform where a gleaming Golden Chariot Train waits to transport invited guests deeper into the castle."
   }
 ]
