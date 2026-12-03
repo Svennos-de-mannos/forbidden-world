@@ -186,9 +186,11 @@ button,
   font-size: 13px;
   border-bottom: 1px solid #2c2a26;
 }
+
 .nav-panel__link:last-child {
   border-bottom: none;
 }
+
 .nav-panel__link.is-active {
   color: #d9a927;
 }
@@ -196,6 +198,7 @@ button,
 .sidebar {
   display: none;
 }
+
 @media (min-width: 768px) {
   .sidebar {
     display: flex;
@@ -206,6 +209,7 @@ button,
     top: 0;
     overflow-y: auto;
     background: #0a0a09;
+    padding: 0.5rem;
   }
 }
 
