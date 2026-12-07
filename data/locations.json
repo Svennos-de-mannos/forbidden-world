@@ -271,7 +271,7 @@
     "color": "#D90429",
     "text": "A prestigious and highly populated town situated outside the boundaries of Eagle's Hope, widely renowned across the realm as a bastion of higher learning, research, and intellectual advancement. The town's economy, culture, and architecture are thoroughly defined by its expansive academic population, drawing scholars, researchers, and arcane students from every corner of the map. Its vibrant streets are constantly filled with ideological debates, bustling bookstores, and theoretical research, making it a critical strategic asset for any faction seeking historical, scientific, or magical data."
   },
-    {
+  {
     "id": "copper-halls",
     "campaign": "openeyes",
     "title": "The Copper Halls",
@@ -287,7 +287,7 @@
     "color": "#060D17",
     "text": "A massive, cavernous dining establishment hidden deep within the Copper Halls, originally managed by Head Forgemaster Roghar. The architectural marvel features a central, twenty-foot-high fire pit suspending a massive, functional record player that constantly broadcasts jazz music, alongside a hidden stone staircase that winds further down into the castle depths."
   },
-    {
+  {
     "id": "manta-bay",
     "campaign": "openeyes",
     "title": "Manta Bay",
@@ -359,7 +359,7 @@
     "color": "#255A8A",
     "text": "A prominent and luxurious establishment located within the windy city of Peregrine. The hotel served as the historic meeting site where Prince Erythros Triton formally met with the adventurers Alice and Bippo to iron out the binding terms, funding structures, and legal parameters needed to charter their new independent faction."
   },
-    {
+  {
     "id": "secret-academy-library",
     "campaign": "openeyes",
     "title": "The Secret Library",
@@ -367,7 +367,7 @@
     "color": "#90031B",
     "text": "A heavily cloaked scriptorium situated completely beyond the Academy's known underground archival floors. Discovered by Lady Rayna Ray while tracing her missing father's logs, this ancient vault preserved the forbidden vellum map of the continental castle grid and the cryptic prophetic text 'LUX INFERNO'."
   },
-   {
+  {
     "id": "elkmane-town",
     "campaign": "openeyes",
     "title": "Elkmane",
@@ -383,7 +383,7 @@
     "color": "#062100",
     "text": "The bustling social and economic hub of Elkmane, constantly packed with frontier traders, rugged travelers, and mercenaries seeking quests and purpose in the northern borderlands. Following the sudden departure of its previous living owner, Alfred, in October 1089, the establishment is now entirely operated and staffed by the reanimated undead servants left behind by Alfred and Snebbu, with the skeleton of the fallen hunter Brandon Sailor serving as the tavern's permanent innkeeper."
   },
-    {
+  {
     "id": "cittamare",
     "campaign": "openeyes",
     "title": "Cittamare",
@@ -407,7 +407,7 @@
     "color": "#4A7FB5",
     "text": "A secluded, transparent glass residence tucked away on the quiet outskirts of Cittamare. Serving as the private estate of Black Cloak commander General Tzayad, the property harbors a staggering spatial anomaly: a concealed rope ladder hidden inside the floorboards that descends directly into the VIP pirate-ship lounge of G. Hunter Station beneath Eagle's Hope."
   },
-    {
+  {
     "id": "crown-basalt",
     "campaign": "openeyes",
     "title": "Crown Basalt",
@@ -479,12 +479,44 @@
     "color": "#FA8072",
     "text": "A newly established medical facility constructed on the Wonderless Timing Guildgrounds following the expedition to Marrow Station. Staffed and managed by the recruited flesh-construct nurse Nerium Leander, the infirmary provides specialized healing, anatomical recovery, and trauma care for returning guild operatives."
   },
-   {
+  {
     "id": "roghars-foundry",
     "campaign": "openeyes",
     "title": "Roghar's Foundry",
     "parent": "forgemasters-restaurant",
     "color": "#B8860B",
     "text": "A vast subterranean warehouse and private royal workshop hidden behind the central fire pit of the Forgemaster's Restaurant. Formerly serving as the personal forge of Head Forgemaster Roghar, the chamber houses an obsidian anvil, ancient crafting tools, and a private railway platform where a gleaming Golden Chariot Train waits to transport invited guests deeper into the castle."
+  },
+  {
+    "id": "borealis",
+    "campaign": "openeyes",
+    "title": "Borealis",
+    "parent": "self",
+    "color": "#bee7df",
+    "text": "The breathtaking capital city of the Kingdom of Falthromar, nestled at the center of the Spine of the World. According to ancient legend, the city was built by the chromatic dragon goddess Chromara using bricks forged from pure, solidified light. Even today, the city's architecture shimmers vibrantly beneath the northern lights. At the heart of Borealis stands the royal castle, which doubles as a grand cathedral dedicated to the Dragon Trinity, silently sheltering a populace of dragons living in human form."
+  },
+  {
+    "id": "god-s-spill",
+    "campaign": "openeyes",
+    "title": "God's Spill",
+    "parent": "self",
+    "color": "#88aa88",
+    "text": "A sprawling, ramshackle wooden city rising out of the freezing marshes of the Gutterlands, constructed atop the salvaged wrecks of old carriages, stranded ships, and stilted timber towers. At the center of the settlement stands an ancient Astrolux ruin fallen from Argo Navis: a towering green spire housing a massive Star Core. This celestial relic radiates steady warmth through the city's waters and fog-choked air while warding off the monsters and restless spirits of the surrounding swamp. The city is governed by its mayor, a bronze dragon named Rustfang, who maintains his human façade while secretly keeping his lair inside the depths of the Astrolux tower."
+  },
+  {
+    "id": "ironbloom",
+    "campaign": "openeyes",
+    "title": "Ironbloom",
+    "parent": "self",
+    "color": "#8a8578",
+    "text": "The major metropolis of the Stormbelt, named for its breathtaking layout shaped like a colossal iron flower. Constructed entirely from forged steel, the city's towers, bridges, and outer walls are engineered with organic, articulated joints that bend, pivot, and sway with the ferocious winds rather than breaking against them. Every spinning turbine and shifting petal of the city channels kinetic energy inward toward its monumental core: the Inner Flower. This massive central generator converts the constant motion of the storm-battered metropolis into a self-sustaining magical power source, illuminating the streets, driving the city's intricate contraptions, and powering the vast network of deep mines running beneath the city."
+  },
+  {
+    "id": "lunna-peaks",
+    "campaign": "openeyes",
+    "title": "Lunna Peaks",
+    "parent": "self",
+    "color": "#8a8578",
+    "text": "The Lunna Peaks is a bustling mountain settlement nestled high among the jagged summits of northern Wolf County, combining the steep-roofed charm of an alpine lodge town with the gritty permanence of a frontier mining hub. For most of the year, temperatures plunge to -13°C or lower, rising to a mild +10°C only during the brief summer months of July and August. At the center of the surrounding range towers one colossal mountain heavily excavated for its rich mineral veins; so vast were its early shafts that miners carved temporary apartments directly into the stone, many of which have since been bought up and converted into cozy, permanent homes beneath the rock."
   }
 ]
