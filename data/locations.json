@@ -519,7 +519,7 @@
     "color": "#8a8578",
     "text": "The Lunna Peaks is a bustling mountain settlement nestled high among the jagged summits of northern Wolf County, combining the steep-roofed charm of an alpine lodge town with the gritty permanence of a frontier mining hub. For most of the year, temperatures plunge to -13°C or lower, rising to a mild +10°C only during the brief summer months of July and August. At the center of the surrounding range towers one colossal mountain heavily excavated for its rich mineral veins; so vast were its early shafts that miners carved temporary apartments directly into the stone, many of which have since been bought up and converted into cozy, permanent homes beneath the rock."
   },
-    {
+  {
     "id": "nordhaven",
     "campaign": "openeyes",
     "title": "Nordhaven",
@@ -535,12 +535,20 @@
     "color": "#1E3A5F",
     "text": "A monumental fortified wall wedged between two towering mountains in the deep North Pole, anchored by a colossal gate so immense that an entire city has been built atop its structure. Standing as the final threshold before the frozen end of the world, it was at these doors that a dying Shandar Bayborn collapsed, awakening with demonic horns as the living vessel of Winterbreeze."
   },
-    {
+  {
     "id": "saint-nicks-mansion",
     "campaign": "openeyes",
     "title": "Saint Nick's Mansion",
     "parent": "nordhaven",
     "color": "#C42847",
     "text": "A magical, hidden estate tucked deep within the blinding snows beyond the harbor of Nordhaven. Imperceptible to ordinary travelers, the mansion only manifests when visitors generate enough genuine Christmas spirit in the surrounding arctic wilderness. In late December 1089, the estate was briefly seized by Sue Grinch and a blue-skinned Shandar Bayborn before the Z-Team liberated Saint Nick and restored the holiday."
+  },
+  {
+    "id": "sha-isfet",
+    "campaign": "openeyes",
+    "title": "Sha Isfet",
+    "parent": "self",
+    "color": "#e09921",
+    "text": "Once the bustling stronghold of the bandit sultan Gage before falling to the Algaros Empire and the Knights of the Blue Rose, its sandstone streets and crowded bazaars remain a vital hub for southern trade and desert travelers. Just beyond the outskirts of the city stands an old, enigmatic temple half-swallowed by the shifting dunes, drawing scholars, treasure hunters, and secretive imperial operatives eager to unlock the dormant power buried within its weathered halls."
   }
 ]

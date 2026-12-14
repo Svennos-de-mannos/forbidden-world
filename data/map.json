@@ -9,5 +9,7 @@
   { "location": "borealis", "q": 40, "r": -25 },
   { "location": "god-s-spill", "q": 35, "r": -17 },
   { "location": "ironbloom", "q": 34, "r": 4 },
-  { "location": "lunna-peaks", "q": 5, "r": -17 }
+  { "location": "lunna-peaks", "q": 5, "r": -17 },
+  { "location": "nordhaven", "q": 15, "r": -44 },
+  { "location": "wintersgate", "q": 56, "r": -71 }
 ]
