@@ -382,6 +382,26 @@
     "tag": "World Event",
     "color": "#d9a927",
     "date": ""
+  },
+  {
+    "order": 25.2,
+    "type": "session",
+    "sessionId": "oneshot-03",
+    "title": "The Ghost of Christmas Past (One-Shot)",
+    "text": "The Z-Team reunites over a year after the siege of Elkmane, traveling to the northern port of Nordhaven to answer a distress call from Saint Nick. Conjuring enough Christmas spirit in the deep snow to reveal Nick's hidden mansion, the hunters battle a blue-skinned Shandar Bayborn, Sue Grinch, and a possessed Saint Nick, ultimately slaying the Grinch and reviving Nick to save Christmas. Meanwhile, a gravely wounded and Frostcreep-ravaged Shandar stumbles south to the colossal mountain barrier of Wintersgate, dying in the freezing cold as demonic horns sprout from his skull, heralding the true arrival of Winterbreeze.",
+    "tag": "One-Shot Log",
+    "color": "#8a4fd9",
+    "date": "Late December 1089"
+  },
+    {
+    "order": 23.3,
+    "type": "session",
+    "sessionId": "session-cresthills-04",
+    "title": "Greed and Contracts (Session 4)",
+    "text": "Following the circus incident, the Crescent Hills crew splits up to explore the old castle ruins, where Adalin unearths a teleportation amulet belonging to Count Silas Ravencroft, and negotiate with Medio Gato for a contract on Watchmaster Robert Blackwood. After bribing two Black Cloak knights at the Goldfish Pub and accepting a psionic counter-offer to betray Gato, the party infiltrates Blackwood's watchtower. Instead of fighting, they seal a bloodpact with the Watchmaster: Adalin executes Medio's captive daughter, Mira, inside a closet and sets a bound Medio ablaze just before he teleports away scarred and vanished.",
+    "tag": "Session Log",
+    "color": "#c42847",
+    "date": "December 1089"
   }
 ]
 

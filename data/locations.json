@@ -518,5 +518,29 @@
     "parent": "self",
     "color": "#8a8578",
     "text": "The Lunna Peaks is a bustling mountain settlement nestled high among the jagged summits of northern Wolf County, combining the steep-roofed charm of an alpine lodge town with the gritty permanence of a frontier mining hub. For most of the year, temperatures plunge to -13°C or lower, rising to a mild +10°C only during the brief summer months of July and August. At the center of the surrounding range towers one colossal mountain heavily excavated for its rich mineral veins; so vast were its early shafts that miners carved temporary apartments directly into the stone, many of which have since been bought up and converted into cozy, permanent homes beneath the rock."
+  },
+    {
+    "id": "nordhaven",
+    "campaign": "openeyes",
+    "title": "Nordhaven",
+    "parent": "self",
+    "color": "#5B8FB9",
+    "text": "A remote, ice-locked harbor settlement situated in the far northern reaches near the North Pole. Serving as the primary landing point for travelers and monster hunters braving the deep arctic snows, the port is famously linked to the legends and hidden workshop of Saint Nick."
+  },
+  {
+    "id": "wintersgate",
+    "campaign": "openeyes",
+    "title": "Wintersgate",
+    "parent": "self",
+    "color": "#1E3A5F",
+    "text": "A monumental fortified wall wedged between two towering mountains in the deep North Pole, anchored by a colossal gate so immense that an entire city has been built atop its structure. Standing as the final threshold before the frozen end of the world, it was at these doors that a dying Shandar Bayborn collapsed, awakening with demonic horns as the living vessel of Winterbreeze."
+  },
+    {
+    "id": "saint-nicks-mansion",
+    "campaign": "openeyes",
+    "title": "Saint Nick's Mansion",
+    "parent": "nordhaven",
+    "color": "#C42847",
+    "text": "A magical, hidden estate tucked deep within the blinding snows beyond the harbor of Nordhaven. Imperceptible to ordinary travelers, the mansion only manifests when visitors generate enough genuine Christmas spirit in the surrounding arctic wilderness. In late December 1089, the estate was briefly seized by Sue Grinch and a blue-skinned Shandar Bayborn before the Z-Team liberated Saint Nick and restored the holiday."
   }
 ]
