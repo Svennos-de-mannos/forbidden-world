@@ -238,5 +238,125 @@
 "color": "#5B8FB9",
 "description": "Answer Saint Nick's distress call in the North Pole and purge the spirits possessing his estate.",
 "text": "Reuniting in the far northern port of Nordhaven, the Z-Team conjured enough Christmas spirit to manifest Saint Nick's hidden mansion, defeating Sue Grinch and banishing the Ghosts of Christmas Past possessing Nick."
-}
+},
+ {
+    "id": "mystery-eagles-hope-nothics",
+    "type": "mystery",
+    "campaign": [
+      "openeyes"
+    ],
+    "title": "Who controls the eyes and Nothics watching Eagle's Hope?",
+    "status": "ongoing",
+    "color": "#FFD23F",
+    "description": "Uncover who commands the twisted Nothics patrolling the time-frozen streets of Eagle's Hope.",
+    "text": "Inside the Sandwalker time-freeze of Eagle's Hope, expeditions are constantly watched by disembodied eyes and grinning, single-eyed Nothics. Intelligence confirms these creatures are the tragic remnants of time-frozen citizens who were never rescued, twisted into living surveillance cameras serving a powerful, unseen master."
+  },
+  {
+    "id": "mystery-sunken-castle",
+    "type": "mystery",
+    "campaign": [
+      "openeyes"
+    ],
+    "title": "Why is Castle Hemmeth buried underground and abandoned?",
+    "status": "ongoing",
+    "color": "#FFD23F",
+    "description": "Investigate the catastrophic collapse that sank and sealed the sprawling royal fortress.",
+    "text": "Spreading like subterranean vines beneath Eagle's County and beyond, the colossal ruins of Castle Hemmeth lie buried and abandoned deep beneath the earth. Though historical records point to a violent conflict in 889 known as Castlefall, the exact mechanism that sank the palace and why it was left sealed for two centuries remain a mystery."
+  },
+  {
+    "id": "mystery-zohar-hemmeth-1",
+    "type": "mystery",
+    "campaign": [
+      "openeyes"
+    ],
+    "title": "What truly happened to King Zohar Hemmeth I?",
+    "status": "ongoing",
+    "color": "#FFD23F",
+    "description": "Uncover the fate and true role of the first Hemmeth monarch during the fall of his castle.",
+    "text": "King Zohar Hemmeth I commissioned Norex Volcron to construct the vast subterranean complex beneath Eagle's Hope and supplied prisoners for dark experiments beneath Graveseal Academy. What drove the first Hemmeth king to build such a monumental underground domain, and what actually befell him when his empire collapsed, remains shrouded in secrecy."
+  },
+  {
+    "id": "mystery-tzayad-endgame",
+    "type": "mystery",
+    "campaign": [
+      "openeyes"
+    ],
+    "title": "What is General Tzayad planning?",
+    "status": "ongoing",
+    "color": "#FFD23F",
+    "description": "Determine the endgame of the immortal body-hopper formerly commanding the Black Cloaks.",
+    "text": "Exposed as an immortal body-hopper who previously lived as Captain George Hunter, Nikos Gladius, and General Bratt Cemby, former Black Cloak commander General Tzayad vanished immediately after Operation Star. With his loyalists reorganizing as the Order of the Gold Cloak, sailing to a cursed petrified island in the Shallow Sea, and smuggling a Winterbreeze crystal through Peregrine, his true objective poses a severe threat."
+  },
+  {
+    "id": "mystery-king-alexander-motives",
+    "type": "mystery",
+    "campaign": [
+      "openeyes"
+    ],
+    "title": "What does King Alexander want with the Eagle's Hope intel?",
+    "status": "ongoing",
+    "color": "#FFD23F",
+    "description": "Uncover King Alexander von Algar's true intentions regarding the castle data and Volcron.",
+    "text": "King Alexander has heavily funded expeditions into Eagle's Hope and personally summoned the Wonderless Timing Guild aboard a VIP Golden Chariot Train to Brass Station. However, warnings from within the castle suggest the King has not been himself ever since he began cooperating with the Volcron Company, casting doubt on what he intends to do with the secrets uncovered below."
+  },
+    {
+    "id": "mystery-crescent-doomsday-race",
+    "type": "mystery",
+    "campaign": [
+      "crescenthills"
+    ],
+    "title": "Why is everyone trying to end the world in Crescent Hills right now?",
+    "status": "ongoing",
+    "color": "#B60B02",
+    "description": "Uncover why every major faction in the city is competing to trigger an apocalypse here and now.",
+    "text": "Before his execution at the circus, Inspector Jarret Amherst revealed that the Flesh Church, the Police Force, and the Dark Family are all actively pursuing the end of the world. Rather than working together, every major player in Crescent Hills—including already disrupted threats like the Anchor Corporation and the Inspector—appears to be fighting to bring about their own version of the apocalypse, leaving one critical question: why here, and why now?"
+  },
+  {
+    "id": "mystery-blackwood-new-world",
+    "type": "mystery",
+    "campaign": [
+      "crescenthills"
+    ],
+    "title": "What is Watchmaster Robert Blackwood's 'New World'?",
+    "status": "ongoing",
+    "color": "#B60B02",
+    "description": "Investigate the new world Blackwood intends to build and why his four targets must die.",
+    "text": "Inside his wall watchtower, Watchmaster Robert Blackwood forced the party into a bloodpact to assassinate Eddelard Nelson, Mikah Crowe, Arthur Marrow, and Medio Gato in exchange for untold riches and land of their own in the 'new world' he plans to create. What this new world actually entails, and why these specific four men stand in its way, remains unknown."
+  },
+  {
+    "id": "mystery-ravencroft-castle-vault",
+    "type": "mystery",
+    "campaign": [
+      "crescenthills"
+    ],
+    "title": "What is locked beneath the old castle ruins?",
+    "status": "ongoing",
+    "color": "#B60B02",
+    "description": "Discover the secrets of the haunted castle ruins and Count Silas Ravencroft's amulet.",
+    "text": "While exploring the ruins of Crescent Hills' old castle, Avani encountered lingering spirits alongside the remains of Hemmeth-era royal guards, while Adalin unearthed a magical amulet belonging to Count Silas Ravencroft. Capable of teleporting its bearer with the right keyword and acting as a key to hidden magic beneath the fortress, the relic points to something powerful sealed below."
+  },
+  {
+    "id": "mystery-laughingmen-crescent-keep",
+    "type": "mystery",
+    "campaign": [
+      "crescenthills"
+    ],
+    "title": "What does Laughingmen Entertainment want with Crescent Keep?",
+    "status": "ongoing",
+    "color": "#B60B02",
+    "description": "Uncover why Fierre Laughingman's company secretly purchased Crescent Keep.",
+    "text": "During their infiltration of the Laughingmen Circus, the party discovered that Laughingmen Entertainment had secretly acquired Crescent Keep. Given Fierre Laughingman's ties to the Mist Parade and the horrors unleashed inside the big top, the company's true plans for the historic keep remain deeply suspicious."
+  },
+  {
+    "id": "mystery-medio-gato-escape",
+    "type": "mystery",
+    "campaign": [
+      "crescenthills"
+    ],
+    "title": "What does Medio Gato know about the end of the world, and where did he go?",
+    "status": "ongoing",
+    "color": "#B60B02",
+    "description": "Track down the scarred crime boss and uncover what he knows about the coming apocalypse.",
+    "text": "Before being ambushed by Watchmaster Robert Blackwood, Medio Gato seemed unusually well-informed about which city power players were trying to end the world, even tipping off the Order of the Black Cloak to sink an Anchor Corporation artifact ship in the harbor. Now permanently scarred across his right side after Adalin set him ablaze, Gato teleported out of the watchtower window and vanished to parts unknown."
+  }
 ]
