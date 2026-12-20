@@ -1,27 +1,51 @@
 [
-  {
-    "id": "quest-undo-sandwalker",
+     {
+    "id": "quest-operation-chariot",
     "type": "quest",
     "campaign": [
       "openeyes"
     ],
-    "title": "MAIN! Undo the Sandwalker Effect",
-    "status": "ongoing",
-    "color": "#FBB037",
-    "description": "Undo the timestop in Eagle’s Hope by venturing into the underground Castle",
-    "text": "The Sandwalker effect is the name for the timestop in the city of Eagle’s Hope. Your main goal should be undoing this time stop. We know that it has something to do with the underground that opened itself up during the earthquakes at Session 0’s Towerfall."
+    "title": "Operation Chariot",
+    "status": "completed",
+    "color": "#FFD23F",
+    "description": "Conduct the first scan and reconnaissance of the subterranean castle beneath Eagle's Hope.",
+    "text": "Commissioned by the Order of the Black Cloak following the destruction of Eagle's Hope's clocktower, the vanguard descended into the ravine to perform the initial scan of the subterranean ruins and Norex Volcron's automated train network."
   },
   {
-    "id": "quest-stop-end-world",
+    "id": "quest-operation-judgement-1",
     "type": "quest",
     "campaign": [
-      "crescenthills"
+      "openeyes"
     ],
-    "title": "MAIN! Stop the end of the World",
-    "status": "ongoing",
-    "color": "#B60B02",
-    "description": "We don’t how but the world is ending!",
-    "text": "Medio Gato has knowledge of the end of the world, as do other important figures in Crescent Hills. However it will happen, by whoever's hand, it will happen in this city."
+    "title": "Operation Judgement",
+    "status": "failed",
+    "color": "#FFD23F",
+    "description": "Scan and explore the first layer of the underground castle on foot without taking the trains.",
+    "text": "Bypassing the automated transit system to explore the castle's upper Copper Halls on foot, the squad entered the scorching Forgemaster's Restaurant. The mission ended in a bloody retreat after Mister Sun ambushed the crew, killing Dr. Thalia Veil and Ninos."
+  },
+  {
+    "id": "quest-operation-hermit-1",
+    "type": "quest",
+    "campaign": [
+      "openeyes"
+    ],
+    "title": "Operation Hermit: Part 1",
+    "status": "completed",
+    "color": "#FFD23F",
+    "description": "Travel to Peregrine and speak with a Triton prince to establish an independent guild.",
+    "text": "Refusing to remain under the thumb of the Order of the Black Cloak, Alice and Bippo traveled to Peregrine, joined forces with Julia Heliotrop, and negotiated a diplomatic pact with Prince Erythros Triton of Tritos to charter and fund the Wonderless Timing Guild."
+  },
+  {
+    "id": "quest-operation-hermit-2",
+    "type": "quest",
+    "campaign": [
+      "openeyes"
+    ],
+    "title": "Operation Hermit: Part 2",
+    "status": "completed",
+    "color": "#FFD23F",
+    "description": "Visit Red Tail and consult scholar Lady Rayna Ray for hidden archives on the castle.",
+    "text": "The guild expedition traveled to the Graveseal Academy in Red Tail to meet with scholar Lady Rayna Ray, uncovering secret maps of the castle's continental spread beneath Eagle's County and inadvertently awakening Harley Seer, the Mothman."
   },
   {
     "id": "quest-operation-star",
@@ -30,10 +54,10 @@
       "openeyes"
     ],
     "title": "Operation Star",
-    "status": "complete",
+    "status": "completed",
     "color": "#FFD23F",
-    "description": "Explore the Golden Hallways",
-    "text": "The white sphinx train will bring you to where the dove familiar of doctor Jane Ursa described a golden hallway filled with statues of what could only be described as heroes. The station was called G. Hunter Station."
+    "description": "Explore G. Hunter Station and its opulent golden halls.",
+    "text": "Riding the white sphinx train into G. Hunter Station, the party explored the gold-and-marble colosseum wing, uncovered General Tzayad's body-hopping secret via a hidden ladder to Cittamare, and rescued the imprisoned Astrolux knight Regor."
   },
   {
     "id": "quest-operation-empress",
@@ -42,220 +66,177 @@
       "openeyes"
     ],
     "title": "Operation Empress",
-    "status": "ongoing",
-    "color": "#936269",
-    "description": "Explore the Flesh Halls",
-    "text": "Doctor Ursa let her dove familiar fly into the black train south, where it ended up back at Marrow Station, with its living walls and bone pillars. For this path, hazard masks shall be provided."
+    "status": "completed",
+    "color": "#FFD23F",
+    "description": "Delve deeper into the flesh-warped wings of Marrow Station.",
+    "text": "Returning to Marrow Station to explore beyond its performance halls, the party entered the infirmary and surgical theater, meeting Dr. Pieter Eliot, recruiting nurse Nerium Leander for the guild, and discovering Charlie Volcron in stasis."
   },
   {
-    "id": "quest-operation-judgement",
+    "id": "quest-operation-judgement-2",
     "type": "quest",
     "campaign": [
       "openeyes"
     ],
-    "title": "Operation Judgement",
-    "status": "failed",
-    "color": "#FF7F11",
-    "description": "Explore the first layer of the underground Castle",
-    "text": "When not engaging with the train at all, the dove familiar of doctor Ursa managed to find its way to a rather central hall, enforced with steel and copper. Heat levels rose drastically in the hall, thus If this hallway is chosen, heatsuits will be provided.\n\nThis Quest was failed after the death of Thalia Veil and Ninos by the hand of Mr Sun."
+    "title": "Operation Judgement II",
+    "status": "completed",
+    "color": "#FFD23F",
+    "description": "Return to the Forgemaster's Restaurant to eliminate Mister Sun and explore the hidden forge.",
+    "text": "In a joint operation with Black Cloak Champion Sigismund and Grave Warden Adriana, the guild returned to the ruined Forgemaster's Restaurant, destroyed Mister Sun using enchanted ice, and breached Roghar's Foundry behind the fire pit."
   },
   {
-    "id": "mystery-sandwalker",
-    "type": "mystery",
+    "id": "quest-operation-pride",
+    "type": "quest",
     "campaign": [
       "openeyes"
     ],
-    "title": "How and why did Eagle’s Hope Freeze in time?",
+    "title": "Operation Pride",
     "status": "ongoing",
-    "color": "#FBB037",
-    "description": "Why was the Sandwalker Effect created?",
-    "text": "The Timestop in Eagle’s Hope was dubbed the sandwalker effect by doctor Jane Ursa, and presumably created somewhere in the underground castle. We know a little of what it is, but why and how it was built remains a mystery."
+    "color": "#FFD23F",
+    "description": "Board the Golden Chariot Train in Roghar's Foundry and explore Brass Station.",
+    "text": "Waiting on a private railway platform inside Roghar's Foundry is a gleaming Golden Chariot Train manned by a robotic host. Bearing an invitation from King Alexander himself, the train awaits the squad in formal attire to carry them down to Brass Station."
   },
   {
-    "id": "mystery-world-end",
-    "type": "mystery",
-    "campaign": [
-      "crescenthills"
-    ],
-    "title": "How will the world end?",
-    "status": "ongoing",
-    "color": "#B60B02",
-    "description": "The world will end in Crescent Hills, but how and why?",
-    "text": "It is in the air off the city. The whole town is living towards the end, and the main factions are preparing. But why, what is going on? And why now?"
-  },
-  {
-    "id": "mystery-arthur-marrow",
-    "type": "mystery",
-    "campaign": [
-      "openeyes",
-      "crescenthills"
-    ],
-    "title": "Who is Arthur Marrow",
-    "status": "ongoing",
-    "color": "#9C0D38",
-    "description": "Who is the mysterious Arthur Marrow",
-    "text": "Arthur Marrow, the priest of the people’s church of the perfect body, lives in Crescent Hills as an important and humble figure. Meanwhile the reports from Eagle’s Hope state that his name was found in Castle Business from 200 years ago. Is it a distant family relation, or something else? Who is this man really?"
-  },
-  {
-    "id": "mystery-castle",
-    "type": "mystery",
+    "id": "quest-operation-envy",
+    "type": "quest",
     "campaign": [
       "openeyes"
     ],
-    "title": "What The fuck is the Castle?",
+    "title": "Operation Envy",
     "status": "ongoing",
-    "color": "#EFCB68",
-    "description": "What is the Castle under Eagle’s Hope?",
-    "text": "When the ground split open, it revealed a giant unknown castle under Eagle’s Hope. It has hallways and structures built by or named after mysterious figures, like Norex Volcron, Arthur Marrow, G. Hunter, and others. It might also very well be related to the old king Zohar Hammeth I, who died in 889, which was 200 Years Ago."
+    "color": "#FFD23F",
+    "description": "Investigate the cursed petrified island in the Shallow Sea.",
+    "text": "Summoned back to the Shallow Sea by his father Caspian, Guildmaster Erythros Triton requested a guild expedition to a cursed stone island that Tritons refuse to approach, after loyalists of former General Tzayad were spotted sailing there."
   },
-   {
+  {
+    "id": "quest-operation-gluttony",
+    "type": "quest",
+    "campaign": [
+      "openeyes"
+    ],
+    "title": "Operation Gluttony",
+    "status": "ongoing",
+    "color": "#FFD23F",
+    "description": "Transport a package from Manta Bay to Mister Dragonfruit in Sha Isfet.",
+    "text": "Arranged through a secret bargain between Alice Charcole and Jack Lemon and sent as a formal quest invite to Guildmaster Erythros, this mission tasks Alice with picking up a classified package in Manta Bay and delivering it to Mister Dragonfruit in Sha Isfet."
+  },
+  {
     "id": "quest-kill-dave",
     "type": "quest",
-    "campaign": ["crescenthills"],
+    "campaign": [
+      "crescenthills"
+    ],
     "title": "Kill Dave the Mushroom",
     "status": "completed",
     "color": "#B60B02",
     "description": "Eliminate the thief Dave at his industrial workplace.",
-    "text": "Following the robbery of Adalin's home, the party accepted a 53 gold piece bounty from private investigator Medio Gato to hunt down Dave the mushroom. The plan is to ambush and execute him at his job in the industrial district."
+    "text": "Following the robbery of Adalin's home, the party accepted a 53 gold piece bounty from private investigator Medio Gato to hunt down Dave the Mushroom, ambushing and executing him at his workplace in the industrial district."
   },
   {
-    "id": "quest-steal-laughingmen-documents",
+    "id": "quest-laughingmen-property",
     "type": "quest",
-    "campaign": ["crescenthills"],
-    "title": "Steal Laughingmen Financial Documents",
-    "status": "ongoing",
-    "color": "#4F8A4C",
-    "description": "Infiltrate the Circus or Casino while the owners are away.",
-    "text": "The party intends to heist the inner offices of Laughingmen Entertainment at night to secure their financial records and paperwork. The operation is scheduled to take place while owners Fierre and Nikki are attending a premier play at the Silvermist Theatre."
-  },
-  {
-    "id": "mystery-laughingmen-property",
-    "type": "mystery",
-    "campaign": ["crescenthills"],
-    "title": "What property did the Laughingmen buy?",
-    "status": "solved",
-    "color": "#EFCB68",
-    "description": "Uncover the newest secret purchase made by Laughingmen Entertainment.",
-    "text": "Medio Gato has offered a 50 gold piece per person reward to figure out exactly what new sector of real estate or land the Laughingmen company has acquired, deeming the massive transactional secrecy highly suspicious.\n\nThe Laugingmen Company has aquired the following property: Crescent Keep"
-  },
-  {
-    "id": "mystery-man-fedora",
-    "type": "mystery",
-    "campaign": ["crescenthills"],
-    "title": "Who is the man in the fedora hat?",
-    "status": "ongoing",
-    "color": "#76677F",
-    "description": "Identify the decaying figure seen in Avani's vision.",
-    "text": "At the start of November, Avani witnessed a strange, terrifying entity wearing a fedora hat walking directly through the Hill District's farmlands, actively rotting and burning the crop fields with every step he took right before the great fire erupted."
-  },
-  {
-    "id": "mystery-laughingmen-connection",
-    "type": "mystery",
-    "campaign": ["openeyes", "crescenthills"],
-    "title": "How is Laughingmen connected to Eagle’s Hope and King Hemmeth I?",
-    "status": "ongoing",
-    "color": "#EFCB68",
-    "description": "Investigate the link between Fierre Laughingman and the ancient underground castle.",
-    "text": "The discovery of correspondence between Fierre Laughingman ('F.L.') and Head Forgemaster Roghar confirms that the Crescent Hills entertainment mogul is actively interacting with the sealed ruins under Eagle's Hope. How an entertainment company obtained blueprints to bypass castle infrastructure, and why they assassinated King Hemmeth I's chief metalworker, remains a... well mystery..."
-  },
-  {
-    "id": "mystery-king-hemmeth-alive",
-    "type": "mystery",
-    "campaign": ["openeyes"],
-    "title": "Is King Hemmeth I still alive?",
-    "status": "ongoing",
-    "color": "#76677F",
-    "description": "Determine if the ancient monarch survived the historical Castlefall event.",
-    "text": "History states that King Zohar Hemmeth I died 200 years ago in 889 when his fortress was swallowed by the earth. However, recent corporate coordination inside the ruins, ongoing automated maintenance, and the precise mechanical execution of Roghar strongly imply that a form of Master of the Castle is still actively commanding forces from the dark."
-  },
-  {
-    "id": "quest-secure-starcore-knowledge",
-    "type": "quest",
-    "campaign": ["openeyes"],
-    "title": "Decipher the Argo Navis Starcore",
-    "status": "ongoing",
-    "color": "#FBB037",
-    "description": "Utilize the new Research Center to analyze the cosmic artifact currently held by Bippo.",
-    "text": "Instead of retrieving standard healing potions, the party walked out of a Peregrine magic shop with a highly volatile Starcore originating from the ancient, fallen space city of Argo Navis. The party must keep this cosmic engine out of hostile hands while safely channeling its power to unlock hidden historical parameters regarding the deep architecture of the world."
-  },
-  {
-    "id": "quest-consult-lady-rayna",
-    "type": "quest",
-    "campaign": ["openeyes"],
-    "title": "Meet the Collector of History",
+    "campaign": [
+      "crescenthills"
+    ],
+    "title": "Uncover the Laughingmen Property Purchase",
     "status": "completed",
-    "color": "#4F8A4C",
-    "description": "Travel to the Graveseal Academy in Red Tail to meet Lady Rayna Ray.",
-    "text": "Lady Rayna, the Academy's Collector of History, has dispatched an urgent message claiming she has uncovered concrete, verified archival data detailing exactly what the subterranean castle under Eagle's Hope is, as well as why and how it was buried 200 years ago. She is eager to hand over her findings if the party meets her inside the multi-towered academy complex."
+    "color": "#B60B02",
+    "description": "Find out what new real estate Laughingmen Entertainment secretly bought for Medio Gato.",
+    "text": "Medio Gato offered a 50 gold piece per person contract to uncover what new piece of real estate Laughingmen Entertainment had secretly acquired. Infiltrating the circus grounds, the party discovered the company had purchased Crescent Keep."
   },
   {
-    "id": "mystery-youri-emerald",
-    "type": "mystery",
-    "campaign": ["openeyes"],
-    "title": "Who is Youri Emerald, and what is his goal?",
-    "status": "ongoing",
-    "color": "#76677F",
-    "description": "Investigate the dangerous rogue figure seen in Bippo's secondary psychic vision.",
-    "text": "When Bippo brought the Starcore to his quarters, he was struck by a secondary, highly lucid vision revealing the active movements of Youri Emerald. Cataloged by internal intelligence as one of the most volatile and dangerous uncontained individuals currently walking the material plane, his direct interest in cosmic anomalies or ancient relic domains remains completely unmapped."
-  },
-  {
-    "id": "mystery-lost-empire-jolera",
-    "type": "mystery",
-    "campaign": ["openeyes"],
-    "title": "What was the Lost Empire of Jolera?",
-    "status": "ongoing",
-    "color": "#EFCB68",
-    "description": "Uncover the history of the ancient empire unearthed by the Starcore's psychic feedback.",
-    "text": "Bippo's contact with the artifact from Argo Navis opened a psychic corridor into a long-forgotten, ancient era: the lost empire of Jolera. How this historical empire correlates to the ancient Astrolux Star People, the sudden fall of Argo Navis in Year 0, or the subsequent creation of King Hemmeth's subterranean fortress remains a vital piece of the global puzzle."
-  },
-  {
-    "id": "mystery-exochon-forbidden-powers",
-    "type": "mystery",
-    "campaign": ["openeyes"],
-    "title": "What forbidden entity powers did the Exochon seek?",
-    "status": "ongoing",
-    "color": "#9C0D38",
-    "description": "Examine the catastrophic curse that brought about the Exochon Extermination.",
-    "text": "Historical records from Year 100 reveal that the Exochon race was brutally smote and cursed to perish in childbirth after attempting to harness forbidden, cosmic entity powers. With Julia Heliotrop joining the party as Guildkeeper to study the links between Eagle's Hope and her people's lost history, the party must discover which specific ancient entity or patron executed this genocidal curse."
-  },
-    {
-    "id": "mystery-lux-inferno",
-    "type": "mystery",
-    "campaign": ["openeyes"],
-    "title": "The Prophecy of LUX INFERNO",
-    "status": "ongoing",
-    "color": "#D90429",
-    "description": "Examine the apocalyptic text uncovered in the Academy's secret library.",
-    "text": "Discovered within the hidden depths of the Graveseal Academy, the ancient biblical text titled 'LUX INFERNO' outlines a catastrophic prophecy dedicated to a primordial fire entity known as The Scorched Lord. The manuscript decrees that the world must be entirely consumed by holy flame to grant it permanent 'shelter' from the impending, absolute arrival of a Frozen Doom."
-  },
-  {
-    "id": "quest-find-evan-glass-body",
+    "id": "quest-kill-robert-blackwood",
     "type": "quest",
-    "campaign": ["openeyes"],
-    "title": "Locate the Remains of Evan Glass",
-    "status": "ongoing",
-    "color": "#FBB037",
-    "description": "Track down and inspect the body of Evan Glass to verify whether he is truly dead.",
-    "text": "Following theories raised aboard the white train during Operation Star, the party suspects that Evan Glass may not be as dead as he appeared after being sniped on the night the clocktower fell. Because of his deep, unsettling ties to The Allseeyer, Merle Dixon intends to use his tracking abilities to locate Glass's physical remains within the frozen streets of Eagle's Hope and confirm his fate once and for all."
+    "campaign": [
+      "crescenthills"
+    ],
+    "title": "Assassinate Watchmaster Robert Blackwood",
+    "status": "failed",
+    "color": "#B60B02",
+    "description": "Fulfill Medio Gato's contract to eliminate Watchmaster Robert Blackwood.",
+    "text": "Hired by Medio Gato to eliminate Watchmaster Robert Blackwood as a suspected ender of the world, the party infiltrated his wall watchtower disguised as the Inspector. Blackwood saw right through the disguise, held Medio and his daughter Mira hostage, and coerced the crew into betraying Gato instead."
   },
   {
-    "id": "quest-defeat-tzayad",
+    "id": "quest-bloodpact-eddelard",
     "type": "quest",
-    "campaign": ["openeyes"],
-    "title": "Hunt Down and Defeat General Tzayad",
+    "campaign": [
+      "crescenthills"
+    ],
+    "title": "Bloodpact Target: Eddelard Nelson",
     "status": "ongoing",
-    "color": "#c42847",
-    "description": "Track the vanished Black Cloak General and put an end to his centuries-long body-hopping.",
-    "text": "Intelligence extracted from the Astrolux knight Regor exposed General Tzayad as the latest vessel for a centuries-old, body-hopping entity who previously lived as Captain George Hunter, Nikos Gladius, and General Bratt Cemby. Now that Tzayad has completely vanished from the Black Cloak encampment outside Eagle's Hope—and with a secret spatial ladder linking G. Hunter Station directly to his private glass house in Cittamare—the party must track him down and permanently end his threat."
+    "color": "#B60B02",
+    "description": "Assassinate Eddelard Nelson as part of Watchmaster Robert Blackwood's bloodpact.",
+    "text": "Sealed by the execution of Mira Gato in the wall watchtower, the party entered a binding bloodpact with Watchmaster Robert Blackwood to eliminate Eddelard Nelson in exchange for untold riches and land in his new world."
   },
-    {
-    "id": "mystery-doomsday-conspiracy",
-    "type": "mystery",
-    "campaign": ["crescenthills", "openeyes"],
-    "title": "Why are the Flesh Church, Police Force, and Dark Family seeking the end of the world?",
+  {
+    "id": "quest-bloodpact-mikah",
+    "type": "quest",
+    "campaign": [
+      "crescenthills"
+    ],
+    "title": "Bloodpact Target: Mikah Crowe",
     "status": "ongoing",
-    "color": "#9C0D38",
-    "description": "Uncover the shared apocalyptic motives of Crescent Hills' major power players.",
-    "text": "Before being executed by Bonkus following his failed vermin-portal ritual at the Laughingmen Circus, the faceless Inspector confessed that he was not alone in his apocalyptic ambitions. With his dying breath, he revealed that the Flesh Church, the city's Police Force, and the Dark Family are all actively pursuing the end of the world. Whether these three factions are secretly collaborating toward a single catastrophic event or competing to usher in rival cosmic entities remains a critical unknown."
-  }
+    "color": "#B60B02",
+    "description": "Assassinate Mikah Crowe as part of Watchmaster Robert Blackwood's bloodpact.",
+    "text": "Sealed by the execution of Mira Gato in the wall watchtower, the party entered a binding bloodpact with Watchmaster Robert Blackwood to eliminate Mikah Crowe in exchange for untold riches and land in his new world."
+  },
+  {
+    "id": "quest-bloodpact-arthur",
+    "type": "quest",
+    "campaign": [
+      "crescenthills"
+    ],
+    "title": "Bloodpact Target: Arthur Marrow",
+    "status": "ongoing",
+    "color": "#B60B02",
+    "description": "Assassinate Arthur Marrow as part of Watchmaster Robert Blackwood's bloodpact.",
+    "text": "Sealed by the execution of Mira Gato in the wall watchtower, the party entered a binding bloodpact with Watchmaster Robert Blackwood to eliminate court physician Arthur Marrow in exchange for untold riches and land in his new world."
+  },
+  {
+    "id": "quest-bloodpact-medio",
+    "type": "quest",
+    "campaign": [
+      "crescenthills"
+    ],
+    "title": "Bloodpact Target: Medio Gato",
+    "status": "ongoing",
+    "color": "#B60B02",
+    "description": "Hunt down and finish off Medio Gato as part of Watchmaster Robert Blackwood's bloodpact.",
+    "text": "After Adalin shot his daughter Mira and set a bound Medio Gato ablaze, the crime boss managed to teleport out of the watchtower window with severe burns. Under Robert Blackwood's bloodpact, the party must track him down and finish the job."
+  },
+  {
+    "id": "quest-zteam-elkmane",
+    "type": "quest",
+    "campaign": [
+      "openeyes"
+    ],
+    "title": "Kill Fritz the Undead Baron in Elkmane",
+    "status": "completed",
+    "color": "#5B8FB9",
+    "description": "Liberate the northern town of Elkmane from Fritz von Armagnac and his necromancer.",
+"text": "Deployed to the northern frontier town of Elkmane in 1088, the Z-Team fortified The Stairs Tavern against an undead siege, slaying the necromancer Alvricht von Clozen and banishing the undead baron Frits von Armagnac into a bottle of wine."
+},
+{
+"id": "quest-oneshot-frozen-ship",
+"type": "quest",
+"campaign": [
+"openeyes"
+],
+"title": "Explore the Frozen Ship in Peregrine",
+"status": "completed",
+"color": "#5B8FB9",
+"description": "Investigate the ice-locked vessel carrying missing guild cargo outside Peregrine.",
+"text": "Joining Black Cloak operative Sigismund and adventurer Shandar Bayborn, Julia Heliotrop and Merle Dixon boarded a mysteriously frozen ship outside Peregrine. The investigation ended in catastrophe when a sealed crystal tied to General Tzayad detonated, destroying the Tower of Air and unleashing Winterbreeze."
+},
+{
+"id": "quest-zteam-santas-mansion",
+"type": "quest",
+"campaign": [
+"openeyes"
+],
+"title": "Exterminate the Ghosts in Santa's Mansion",
+"status": "completed",
+"color": "#5B8FB9",
+"description": "Answer Saint Nick's distress call in the North Pole and purge the spirits possessing his estate.",
+"text": "Reuniting in the far northern port of Nordhaven, the Z-Team conjured enough Christmas spirit to manifest Saint Nick's hidden mansion, defeating Sue Grinch and banishing the Ghosts of Christmas Past possessing Nick."
+}
 ]
